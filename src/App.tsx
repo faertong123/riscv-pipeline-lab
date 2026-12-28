@@ -402,7 +402,7 @@ export default function App() {
 
       <footer className="site-footer mono">
         <span>RISC-V Pipeline Lab · RV32I 5-Stage CPU Simulator</span>
-        <span>MITNC-1.0 · Copyright (c) 2026 faertong123</span>
+        <span>MIT · Copyright (c) 2026 faertong123</span>
       </footer>
     </div>
   );

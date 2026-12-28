@@ -8,7 +8,7 @@
 
 [![Launch App](https://img.shields.io/badge/Launch_App-GitHub_Pages-f97316?style=flat-square&logo=githubpages&logoColor=white)](https://faertong123.github.io/riscv-pipeline-lab/)
 [![CI](https://github.com/faertong123/riscv-pipeline-lab/actions/workflows/deploy.yml/badge.svg)](https://github.com/faertong123/riscv-pipeline-lab/actions/workflows/deploy.yml)
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-f97316?style=flat-square)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-f97316?style=flat-square)](LICENSE)
 
 **[→ Launch App](https://faertong123.github.io/riscv-pipeline-lab/)** · **[Portfolio](https://faertong123.github.io/)**
 
@@ -46,4 +46,4 @@ npm run build # TypeScript 校验 + Vite 生产构建
 
 ## 许可证（License）
 
-本项目采用 **[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)**（`SPDX-License-Identifier: LicenseRef-MITNC-1.0`）发布。
+本项目采用 **[MIT License](LICENSE)** 发布。
